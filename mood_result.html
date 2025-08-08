@@ -1,0 +1,6 @@
+<h3>All Moods Logged</h3>
+<ul>
+  {% for entry in logs %}
+    <li>{{ entry.name }} - {{ entry.mood }} ({{ entry.reason }})</li>
+  {% endfor %}
+</ul>

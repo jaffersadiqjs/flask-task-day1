@@ -1,0 +1,6 @@
+<h3>Available Courses:</h3>
+<ul>
+  {% for course in courses %}
+    <li>{{ course.code }} - {{ course.name }} ({{ course.dept }})</li>
+  {% endfor %}
+</ul>
